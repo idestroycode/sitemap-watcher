@@ -3,21 +3,21 @@
     "health-canada": {
       "ok": true,
       "baseline": false,
-      "urlsInSitemap": 14956,
-      "urlsMatchingFilter": 5842,
-      "newOrUpdated": 0
+      "urlsInSitemap": 14958,
+      "urlsMatchingFilter": 5843,
+      "newOrUpdated": 34
     },
     "cra": {
       "ok": true,
       "baseline": false,
-      "urlsInSitemap": 12475,
-      "urlsMatchingFilter": 285,
+      "urlsInSitemap": 11584,
+      "urlsMatchingFilter": 284,
       "newOrUpdated": 0
     },
     "canada-services": {
       "ok": true,
       "baseline": false,
-      "urlsInSitemap": 2179,
+      "urlsInSitemap": 2180,
       "urlsMatchingFilter": 123,
       "newOrUpdated": 0
     },
@@ -31,23 +31,23 @@
     "public-health": {
       "ok": true,
       "baseline": false,
-      "urlsInSitemap": 8852,
+      "urlsInSitemap": 8853,
       "urlsMatchingFilter": 223,
       "newOrUpdated": 0
     },
     "department-finance": {
       "ok": true,
       "baseline": false,
-      "urlsInSitemap": 4583,
+      "urlsInSitemap": 4584,
       "urlsMatchingFilter": 27,
       "newOrUpdated": 0
     },
     "agco": {
       "ok": true,
       "baseline": false,
-      "urlsInSitemap": 5217,
-      "urlsMatchingFilter": 1466,
-      "newOrUpdated": 0
+      "urlsInSitemap": 5219,
+      "urlsMatchingFilter": 1467,
+      "newOrUpdated": 1
     }
   }
 }
