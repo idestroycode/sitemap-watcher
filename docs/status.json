@@ -3,23 +3,23 @@
     "health-canada": {
       "ok": true,
       "baseline": false,
-      "urlsInSitemap": 14958,
-      "urlsMatchingFilter": 5843,
-      "newOrUpdated": 34
+      "urlsInSitemap": 14959,
+      "urlsMatchingFilter": 5844,
+      "newOrUpdated": 10
     },
     "cra": {
       "ok": true,
       "baseline": false,
-      "urlsInSitemap": 11584,
+      "urlsInSitemap": 11592,
       "urlsMatchingFilter": 284,
       "newOrUpdated": 0
     },
     "canada-services": {
       "ok": true,
       "baseline": false,
-      "urlsInSitemap": 2180,
-      "urlsMatchingFilter": 123,
-      "newOrUpdated": 0
+      "urlsInSitemap": 2181,
+      "urlsMatchingFilter": 124,
+      "newOrUpdated": 7
     },
     "canada-news": {
       "ok": true,
@@ -31,7 +31,7 @@
     "public-health": {
       "ok": true,
       "baseline": false,
-      "urlsInSitemap": 8853,
+      "urlsInSitemap": 8849,
       "urlsMatchingFilter": 223,
       "newOrUpdated": 0
     },
@@ -47,7 +47,7 @@
       "baseline": false,
       "urlsInSitemap": 5219,
       "urlsMatchingFilter": 1467,
-      "newOrUpdated": 1
+      "newOrUpdated": 0
     }
   }
 }
