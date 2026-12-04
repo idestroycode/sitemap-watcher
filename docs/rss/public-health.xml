@@ -5,7 +5,13 @@
     <link>https://idestroycode.github.io/sitemap-watcher/rss/public-health.xml</link>
     <description>Sitemap URLs whose lastmod has changed</description>
     <atom:link href="https://idestroycode.github.io/sitemap-watcher/rss/public-health.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 01 Jan 1970 00:00:00 GMT</lastBuildDate>
-
+    <lastBuildDate>Fri, 04 Dec 2026 07:12:59 GMT</lastBuildDate>
+    <item>
+      <title>[Public Health Agency of Canada] Drug-related acute toxicity mortality across racialized and ethnic groups: a rapid review, HPCDP: Vol 46(11/12), November/December 2026</title>
+      <link>https://www.canada.ca/en/public-health/services/reports-publications/health-promotion-chronic-disease-prevention-canada-research-policy-practice/vol-46-no-11-12-2026/drug-related-acute-toxicity-mortality-racialized-ethnic-groups-rapid-review.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/public-health/services/reports-publications/health-promotion-chronic-disease-prevention-canada-research-policy-practice/vol-46-no-11-12-2026/drug-related-acute-toxicity-mortality-racialized-ethnic-groups-rapid-review.html#2026-12-03T07:18:15.107-05:00</guid>
+      <pubDate>Thu, 03 Dec 2026 12:18:15 GMT</pubDate>
+      <description>&lt;p&gt;&lt;a href=&quot;https://www.canada.ca/en/public-health/services/reports-publications/health-promotion-chronic-disease-prevention-canada-research-policy-practice/vol-46-no-11-12-2026/drug-related-acute-toxicity-mortality-racialized-ethnic-groups-rapid-review.html&quot;&gt;https://www.canada.ca/en/public-health/services/reports-publications/health-promotion-chronic-disease-prevention-canada-research-policy-practice/vol-46-no-11-12-2026/drug-related-acute-toxicity-mortality-racialized-ethnic-groups-rapid-review.html&lt;/a&gt;&lt;/p&gt;&lt;p&gt;New URL. Last modified: Thursday, December 3, 2026 at 7:18 AM EST&lt;/p&gt;</description>
+    </item>
   </channel>
 </rss>
