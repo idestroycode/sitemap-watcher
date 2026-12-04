@@ -3,16 +3,16 @@
     "health-canada": {
       "ok": true,
       "baseline": false,
-      "urlsInSitemap": 14924,
+      "urlsInSitemap": 14925,
       "urlsMatchingFilter": 5825,
-      "newOrUpdated": 0
+      "newOrUpdated": 4
     },
     "cra": {
       "ok": true,
       "baseline": false,
-      "urlsInSitemap": 11972,
+      "urlsInSitemap": 12089,
       "urlsMatchingFilter": 285,
-      "newOrUpdated": 1
+      "newOrUpdated": 0
     },
     "canada-services": {
       "ok": true,
@@ -33,7 +33,7 @@
       "baseline": false,
       "urlsInSitemap": 8845,
       "urlsMatchingFilter": 224,
-      "newOrUpdated": 1
+      "newOrUpdated": 0
     },
     "department-finance": {
       "ok": true,
