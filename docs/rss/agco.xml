@@ -5,7 +5,14 @@
     <link>https://idestroycode.github.io/sitemap-watcher/rss/agco.xml</link>
     <description>Sitemap URLs whose lastmod has changed</description>
     <atom:link href="https://idestroycode.github.io/sitemap-watcher/rss/agco.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 09 Dec 2026 04:12:47 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 07:10:15 GMT</lastBuildDate>
+    <item>
+      <title>[AGCO] Data Inventory</title>
+      <link>https://www.agco.ca/en/general/data-inventory</link>
+      <guid isPermaLink="false">https://www.agco.ca/en/general/data-inventory#2026-12-09T11:35:14-05:00</guid>
+      <pubDate>Wed, 09 Dec 2026 16:35:14 GMT</pubDate>
+      <description>&lt;p&gt;&lt;a href=&quot;https://www.agco.ca/en/general/data-inventory&quot;&gt;https://www.agco.ca/en/general/data-inventory&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Updated. Last modified: Wednesday, December 9, 2026 at 11:35 AM EST (previously Monday, October 19, 2026 at 1:36 PM EDT)&lt;/p&gt;</description>
+    </item>
     <item>
       <title>[AGCO] Status of current cannabis retail store applications TEST</title>
       <link>https://www.agco.ca/en/cannabis/status-current-cannabis-retail-store-applications-test</link>
