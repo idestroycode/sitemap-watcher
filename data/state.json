@@ -5534,9 +5534,10 @@
     "https://www.canada.ca/en/health-canada/services/licences-authorizations-registrations-drug-health-products/licence-authorization-registration-forms-drug-health-products/drug-authorizing/drug-identification-numbers.html": "2021-11-30T07:24:16.228-05:00",
     "https://www.canada.ca/en/health-canada/services/licences-authorizations-registrations-drug-health-products/licence-authorization-registration-forms-drug-health-products/medical-device-licensing.html": "2025-01-17T07:50:42.036-05:00",
     "https://www.canada.ca/en/health-canada/services/licences-authorizations-registrations-drug-health-products/licence-authorization-registration-forms-drug-health-products/natural-health-product-licensing.html": "2025-03-19T14:36:01.840-04:00",
-    "https://www.canada.ca/en/health-canada/services/licences-authorizations-registrations-drug-health-products/licence-authorization-registration-forms-drug-health-products/natural-health-product-licensing/bulletin.html": "2026-11-18T11:23:47.730-05:00",
+    "https://www.canada.ca/en/health-canada/services/licences-authorizations-registrations-drug-health-products/licence-authorization-registration-forms-drug-health-products/natural-health-product-licensing/bulletin.html": "2026-12-14T09:51:02.800-05:00",
     "https://www.canada.ca/en/health-canada/services/licences-authorizations-registrations-drug-health-products/licence-authorization-registration-forms-drug-health-products/natural-health-product-licensing/bulletin/announcing-updates-nhp-web-product-licence-application-amendment-notification-form.html": "2025-12-15T08:50:31.440-05:00",
     "https://www.canada.ca/en/health-canada/services/licences-authorizations-registrations-drug-health-products/licence-authorization-registration-forms-drug-health-products/natural-health-product-licensing/bulletin/application-withdrawal-request-form.html": "2025-11-04T08:56:08.753-05:00",
+    "https://www.canada.ca/en/health-canada/services/licences-authorizations-registrations-drug-health-products/licence-authorization-registration-forms-drug-health-products/natural-health-product-licensing/bulletin/brand-name-self-assessment-tool.html": "2026-12-14T09:48:57.484-05:00",
     "https://www.canada.ca/en/health-canada/services/licences-authorizations-registrations-drug-health-products/licence-authorization-registration-forms-drug-health-products/natural-health-product-licensing/bulletin/class-ii-submissions.html": "2025-06-11T14:24:55.387-04:00",
     "https://www.canada.ca/en/health-canada/services/licences-authorizations-registrations-drug-health-products/licence-authorization-registration-forms-drug-health-products/natural-health-product-licensing/bulletin/class-iii-submissions.html": "2025-03-05T08:54:18.841-05:00",
     "https://www.canada.ca/en/health-canada/services/licences-authorizations-registrations-drug-health-products/licence-authorization-registration-forms-drug-health-products/natural-health-product-licensing/bulletin/company-notification-form.html": "2026-11-18T11:18:07.857-05:00",
@@ -8546,6 +8547,28 @@
  "agco": "[[\"https://www.agco.ca/sitemap.xml?page=1\",\"https://www.agco.ca/sitemap.xml?page=2\",\"https://www.agco.ca/sitemap.xml?page=3\"],\"exclude\",[\"/fr/\",\"agco\\\\.ca/fr([/?#]|$)\",\"horse\",\"gaming\",\"lottery\"]]"
 },
 "items": [
+ {
+  "id": "https://www.canada.ca/en/health-canada/services/licences-authorizations-registrations-drug-health-products/licence-authorization-registration-forms-drug-health-products/natural-health-product-licensing/bulletin.html#2026-12-14T09:51:02.800-05:00",
+  "feedId": "health-canada",
+  "feedName": "Health Canada",
+  "title": "Natural Health Product Licensing Bulletin",
+  "link": "https://www.canada.ca/en/health-canada/services/licences-authorizations-registrations-drug-health-products/licence-authorization-registration-forms-drug-health-products/natural-health-product-licensing/bulletin.html",
+  "lastmod": "2026-12-14T09:51:02.800-05:00",
+  "kind": "Updated",
+  "previous": "2026-11-18T11:23:47.730-05:00",
+  "detectedAt": "2026-12-14T15:52:09.486Z"
+ },
+ {
+  "id": "https://www.canada.ca/en/health-canada/services/licences-authorizations-registrations-drug-health-products/licence-authorization-registration-forms-drug-health-products/natural-health-product-licensing/bulletin/brand-name-self-assessment-tool.html#2026-12-14T09:48:57.484-05:00",
+  "feedId": "health-canada",
+  "feedName": "Health Canada",
+  "title": "Brand Name Self-Assessment Tool for Natural Health Products",
+  "link": "https://www.canada.ca/en/health-canada/services/licences-authorizations-registrations-drug-health-products/licence-authorization-registration-forms-drug-health-products/natural-health-product-licensing/bulletin/brand-name-self-assessment-tool.html",
+  "lastmod": "2026-12-14T09:48:57.484-05:00",
+  "kind": "New URL",
+  "previous": "",
+  "detectedAt": "2026-12-14T15:52:09.486Z"
+ },
  {
   "id": "https://www.canada.ca/en/health-canada/corporate/about-health-canada/public-engagement/external-advisory-bodies/health-products-containing-cannabis/summary-affiliations-interests.html#2026-12-11T13:18:57.379-05:00",
   "feedId": "health-canada",
@@ -11822,28 +11845,6 @@
   "lastmod": "2026-11-23T12:37:35.346-05:00",
   "kind": "New URL",
   "previous": "",
-  "detectedAt": "2026-11-24T01:44:57.374Z"
- },
- {
-  "id": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/notices/etsl36-basic-facts-insurance-premiums-other-than-marine.html#2026-11-23T11:43:11.508-05:00",
-  "feedId": "cra",
-  "feedName": "CRA",
-  "title": "ETSL36 Basic facts – Insurance premiums other than marine",
-  "link": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/notices/etsl36-basic-facts-insurance-premiums-other-than-marine.html",
-  "lastmod": "2026-11-23T11:43:11.508-05:00",
-  "kind": "New URL",
-  "previous": "",
-  "detectedAt": "2026-11-24T01:44:57.374Z"
- },
- {
-  "id": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/notices/etsl68-frequently-asked-questions-regarding-part-1-excise-tax-act.html#2026-11-23T11:55:36.706-05:00",
-  "feedId": "cra",
-  "feedName": "CRA",
-  "title": "ETSL68 Frequently asked questions regarding Part I of the Excise Tax Act",
-  "link": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/notices/etsl68-frequently-asked-questions-regarding-part-1-excise-tax-act.html",
-  "lastmod": "2026-11-23T11:55:36.706-05:00",
-  "kind": "Updated",
-  "previous": "2026-11-20T11:43:44.498-05:00",
   "detectedAt": "2026-11-24T01:44:57.374Z"
  }
 ]
