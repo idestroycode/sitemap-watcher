@@ -3,9 +3,9 @@
     "health-canada": {
       "ok": true,
       "baseline": false,
-      "urlsInSitemap": 14917,
+      "urlsInSitemap": 14908,
       "urlsMatchingFilter": 5831,
-      "newOrUpdated": 2
+      "newOrUpdated": 1
     },
     "cra": {
       "ok": true,
@@ -31,7 +31,7 @@
     "public-health": {
       "ok": true,
       "baseline": false,
-      "urlsInSitemap": 8846,
+      "urlsInSitemap": 8848,
       "urlsMatchingFilter": 225,
       "newOrUpdated": 0
     },
