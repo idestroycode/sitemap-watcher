@@ -5,7 +5,14 @@
     <link>https://idestroycode.github.io/sitemap-watcher/rss/agco.xml</link>
     <description>Sitemap URLs whose lastmod has changed</description>
     <atom:link href="https://idestroycode.github.io/sitemap-watcher/rss/agco.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 10 Dec 2026 07:10:15 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:14:01 GMT</lastBuildDate>
+    <item>
+      <title>[AGCO] Organizational Structure</title>
+      <link>https://www.agco.ca/en/general/organizational-structure</link>
+      <guid isPermaLink="false">https://www.agco.ca/en/general/organizational-structure#2026-12-16T11:11:05-05:00</guid>
+      <pubDate>Wed, 16 Dec 2026 16:11:05 GMT</pubDate>
+      <description>&lt;p&gt;&lt;a href=&quot;https://www.agco.ca/en/general/organizational-structure&quot;&gt;https://www.agco.ca/en/general/organizational-structure&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Updated. Last modified: Wednesday, December 16, 2026 at 11:11 AM EST (previously Monday, July 20, 2026 at 8:12 AM EDT)&lt;/p&gt;</description>
+    </item>
     <item>
       <title>[AGCO] Data Inventory</title>
       <link>https://www.agco.ca/en/general/data-inventory</link>

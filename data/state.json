@@ -878,7 +878,7 @@
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/biologics-radio-pharmaceuticals-genetic-therapies/legislation-guidelines/canada-gazette-part-2.html": "2017-07-28T14:56:40.395-04:00",
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/biologics-radio-pharmaceuticals-genetic-therapies/legislation-guidelines/notices.html": "2017-07-28T14:56:40.613-04:00",
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/biologics-radio-pharmaceuticals-genetic-therapies/regulatory-initiatives/blood-blood-components.html": "2025-04-16T08:36:52.582-04:00",
-    "https://www.canada.ca/en/health-canada/services/drugs-health-products/biologics-radio-pharmaceuticals-genetic-therapies/what-new-biologics-radiopharmaceuticals-genetic-therapies-health-canada.html": "2026-12-15T10:46:00.060-05:00",
+    "https://www.canada.ca/en/health-canada/services/drugs-health-products/biologics-radio-pharmaceuticals-genetic-therapies/what-new-biologics-radiopharmaceuticals-genetic-therapies-health-canada.html": "2026-12-16T15:27:28.955-05:00",
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/biologics-radiopharmaceuticals-genetic-therapies.html": "2022-07-28T14:01:21.473-04:00",
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/biologics-radiopharmaceuticals-genetic-therapies/activities/announcements/government-response-organ-tissue-donation-transplantation.html": "2017-05-04T18:53:16.269-04:00",
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/biologics-radiopharmaceuticals-genetic-therapies/activities/announcements/notice-revision-administrative-practice.html": "2017-05-04T18:53:14.881-04:00",
@@ -2832,7 +2832,7 @@
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/summary-basis-decision/reader-guide-phase-2-summary-basis-decision-medical-devices.html": "2026-01-30T15:49:33.479-05:00",
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/summary-basis-decision/reader-guide-summary-basis-decision-drugs.html": "2020-11-30T08:45:43.962-05:00",
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/summary-basis-decision/reader-guide-summary-basis-decision-medical-devices.html": "2018-06-29T09:18:34.755-04:00",
-    "https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/what-new-drug-products-health-canada.html": "2026-12-15T10:38:56.793-05:00",
+    "https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/what-new-drug-products-health-canada.html": "2026-12-16T15:12:37.675-05:00",
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/funding-fees.html": "2025-08-13T10:02:26.779-04:00",
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/funding-fees/cost-recovery-initiative.html": "2023-12-22T09:43:21.177-05:00",
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/funding-fees/cost-recovery-initiative/proposed-veterinary-master-files-consultation-comments.html": "2023-12-22T09:07:19.910-05:00",
@@ -6789,7 +6789,7 @@
     "https://www.agco.ca/en/general/open-data-and-disclosure-old": "2024-06-24T14:56:50-04:00",
     "https://www.agco.ca/en/general/open-data-publications-and-reports": "2024-09-09T16:17:50-04:00",
     "https://www.agco.ca/en/general/organizational-chart-december-20-2018": "2024-02-26T15:04:24-05:00",
-    "https://www.agco.ca/en/general/organizational-structure": "2026-07-20T08:12:24-04:00",
+    "https://www.agco.ca/en/general/organizational-structure": "2026-12-16T11:11:05-05:00",
     "https://www.agco.ca/en/general/our-community": "2026-01-13T15:06:10-05:00",
     "https://www.agco.ca/en/general/page-not-found": "2024-03-26T15:24:22-04:00",
     "https://www.agco.ca/en/general/photo-identification": "2024-02-26T15:20:23-05:00",
@@ -8548,6 +8548,39 @@
  "agco": "[[\"https://www.agco.ca/sitemap.xml?page=1\",\"https://www.agco.ca/sitemap.xml?page=2\",\"https://www.agco.ca/sitemap.xml?page=3\"],\"exclude\",[\"/fr/\",\"agco\\\\.ca/fr([/?#]|$)\",\"horse\",\"gaming\",\"lottery\"]]"
 },
 "items": [
+ {
+  "id": "https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/what-new-drug-products-health-canada.html#2026-12-16T15:12:37.675-05:00",
+  "feedId": "health-canada",
+  "feedName": "Health Canada",
+  "title": "What's new: Drug products",
+  "link": "https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/what-new-drug-products-health-canada.html",
+  "lastmod": "2026-12-16T15:12:37.675-05:00",
+  "kind": "Updated",
+  "previous": "2026-12-15T10:38:56.793-05:00",
+  "detectedAt": "2026-12-16T23:13:02.325Z"
+ },
+ {
+  "id": "https://www.canada.ca/en/health-canada/services/drugs-health-products/biologics-radio-pharmaceuticals-genetic-therapies/what-new-biologics-radiopharmaceuticals-genetic-therapies-health-canada.html#2026-12-16T15:27:28.955-05:00",
+  "feedId": "health-canada",
+  "feedName": "Health Canada",
+  "title": "What's new: Biologics, radiopharmaceuticals and genetic therapies",
+  "link": "https://www.canada.ca/en/health-canada/services/drugs-health-products/biologics-radio-pharmaceuticals-genetic-therapies/what-new-biologics-radiopharmaceuticals-genetic-therapies-health-canada.html",
+  "lastmod": "2026-12-16T15:27:28.955-05:00",
+  "kind": "Updated",
+  "previous": "2026-12-15T10:46:00.060-05:00",
+  "detectedAt": "2026-12-16T23:13:02.325Z"
+ },
+ {
+  "id": "https://www.agco.ca/en/general/organizational-structure#2026-12-16T11:11:05-05:00",
+  "feedId": "agco",
+  "feedName": "AGCO",
+  "title": "Organizational Structure",
+  "link": "https://www.agco.ca/en/general/organizational-structure",
+  "lastmod": "2026-12-16T11:11:05-05:00",
+  "kind": "Updated",
+  "previous": "2026-07-20T08:12:24-04:00",
+  "detectedAt": "2026-12-16T23:14:01.037Z"
+ },
  {
   "id": "https://www.canada.ca/en/health-canada/services/drugs-health-products/funding-fees/small-business-mitigation.html#2026-12-16T09:46:50.159-05:00",
   "feedId": "health-canada",
@@ -11813,39 +11846,6 @@
   "lastmod": "2026-11-23T13:27:27.556-05:00",
   "kind": "Updated",
   "previous": "2025-12-12T09:45:03.504-05:00",
-  "detectedAt": "2026-11-24T01:44:54.300Z"
- },
- {
-  "id": "https://www.canada.ca/en/health-canada/services/drugs-health-products/funding-fees/fees-respect-human-drugs-medical-devices/right-sell-drugs-funding-fees-drugs-health-products.html#2026-11-23T13:31:00.477-05:00",
-  "feedId": "health-canada",
-  "feedName": "Health Canada",
-  "title": "Fees for Right to Sell Drugs for Human Use",
-  "link": "https://www.canada.ca/en/health-canada/services/drugs-health-products/funding-fees/fees-respect-human-drugs-medical-devices/right-sell-drugs-funding-fees-drugs-health-products.html",
-  "lastmod": "2026-11-23T13:31:00.477-05:00",
-  "kind": "Updated",
-  "previous": "2025-12-01T08:13:22.697-05:00",
-  "detectedAt": "2026-11-24T01:44:54.300Z"
- },
- {
-  "id": "https://www.canada.ca/en/health-canada/services/drugs-health-products/funding-fees/fees-respect-human-drugs-medical-devices/drug-establishment-licence-funding-fees-drugs-health-products.html#2026-11-23T13:30:08.992-05:00",
-  "feedId": "health-canada",
-  "feedName": "Health Canada",
-  "title": "Drug establishment licence (Drugs for human use) and associated fees",
-  "link": "https://www.canada.ca/en/health-canada/services/drugs-health-products/funding-fees/fees-respect-human-drugs-medical-devices/drug-establishment-licence-funding-fees-drugs-health-products.html",
-  "lastmod": "2026-11-23T13:30:08.992-05:00",
-  "kind": "Updated",
-  "previous": "2025-12-01T08:12:10.813-05:00",
-  "detectedAt": "2026-11-24T01:44:54.300Z"
- },
- {
-  "id": "https://www.canada.ca/en/health-canada/services/drugs-health-products/funding-fees/fees-respect-human-drugs-medical-devices/right-sell-licensed-class-medical-devices-funding-fees-drugs.html#2026-11-23T13:34:46.768-05:00",
-  "feedId": "health-canada",
-  "feedName": "Health Canada",
-  "title": "Fees for the right to sell licensed or authorized Class II, III or IV medical devices",
-  "link": "https://www.canada.ca/en/health-canada/services/drugs-health-products/funding-fees/fees-respect-human-drugs-medical-devices/right-sell-licensed-class-medical-devices-funding-fees-drugs.html",
-  "lastmod": "2026-11-23T13:34:46.768-05:00",
-  "kind": "Updated",
-  "previous": "2025-12-01T08:13:37.672-05:00",
   "detectedAt": "2026-11-24T01:44:54.300Z"
  }
 ]
