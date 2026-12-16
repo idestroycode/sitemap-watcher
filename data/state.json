@@ -2847,10 +2847,10 @@
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/funding-fees/notice-updated-guidance-documents-new-fees-policies.html": "2026-02-02T10:04:29.588-05:00",
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/funding-fees/review-drug-establishment-licence.html": "2025-11-24T13:52:10.070-05:00",
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/funding-fees/review-medical-device-establishment-licence.html": "2025-11-24T13:51:25.015-05:00",
-    "https://www.canada.ca/en/health-canada/services/drugs-health-products/funding-fees/small-business-mitigation.html": "2025-09-11T15:49:13.748-04:00",
-    "https://www.canada.ca/en/health-canada/services/drugs-health-products/funding-fees/small-business-mitigation/after-apply.html": "2025-09-11T13:08:06.672-04:00",
-    "https://www.canada.ca/en/health-canada/services/drugs-health-products/funding-fees/small-business-mitigation/before-apply.html": "2026-12-08T14:29:58.133-05:00",
-    "https://www.canada.ca/en/health-canada/services/drugs-health-products/funding-fees/small-business-mitigation/how-apply.html": "2025-09-11T16:02:03.414-04:00",
+    "https://www.canada.ca/en/health-canada/services/drugs-health-products/funding-fees/small-business-mitigation.html": "2026-12-16T09:46:50.159-05:00",
+    "https://www.canada.ca/en/health-canada/services/drugs-health-products/funding-fees/small-business-mitigation/after-apply.html": "2026-12-16T09:48:12.776-05:00",
+    "https://www.canada.ca/en/health-canada/services/drugs-health-products/funding-fees/small-business-mitigation/before-apply.html": "2026-12-16T09:47:16.184-05:00",
+    "https://www.canada.ca/en/health-canada/services/drugs-health-products/funding-fees/small-business-mitigation/how-apply.html": "2026-12-16T09:47:43.541-05:00",
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/funding-fees/veterinary-drugs.html": "2026-06-11T15:06:39.164-04:00",
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/funding-fees/veterinary-drugs/fees-applications-dealers-licences-controlled-drugs-substances.html": "2023-05-10T09:21:41.455-04:00",
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/funding-fees/veterinary-drugs/submission-evaluation-fees.html": "2026-11-23T13:31:40.261-05:00",
@@ -4862,7 +4862,7 @@
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/veterinary-drugs/veterinary-health-products.html": "2024-11-06T13:53:09.527-05:00",
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/veterinary-drugs/veterinary-health-products/archived-veterinary-health-products-abc.html": "2026-08-31T11:23:01.106-04:00",
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/veterinary-drugs/veterinary-health-products/list-c.html": "2026-08-31T13:32:05.930-04:00",
-    "https://www.canada.ca/en/health-canada/services/drugs-health-products/veterinary-drugs/what-new-veterinary-drugs.html": "2026-12-15T10:51:34.391-05:00",
+    "https://www.canada.ca/en/health-canada/services/drugs-health-products/veterinary-drugs/what-new-veterinary-drugs.html": "2026-12-15T10:51:34.754-05:00",
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/what-new.html": "2017-05-04T19:09:59.776-04:00",
     "https://www.canada.ca/en/health-canada/services/drugs-medical-devices.html": "2026-10-23T13:04:39.373-04:00",
     "https://www.canada.ca/en/health-canada/services/drugs-medical-devices/acetaminophen-and-children.html": "2026-01-09T15:14:51.360-05:00",
@@ -8549,6 +8549,50 @@
 },
 "items": [
  {
+  "id": "https://www.canada.ca/en/health-canada/services/drugs-health-products/funding-fees/small-business-mitigation.html#2026-12-16T09:46:50.159-05:00",
+  "feedId": "health-canada",
+  "feedName": "Health Canada",
+  "title": "Small business mitigation for drugs and medical devices: Small business fee reduction measures",
+  "link": "https://www.canada.ca/en/health-canada/services/drugs-health-products/funding-fees/small-business-mitigation.html",
+  "lastmod": "2026-12-16T09:46:50.159-05:00",
+  "kind": "Updated",
+  "previous": "2025-09-11T15:49:13.748-04:00",
+  "detectedAt": "2026-12-16T16:33:37.351Z"
+ },
+ {
+  "id": "https://www.canada.ca/en/health-canada/services/drugs-health-products/funding-fees/small-business-mitigation/before-apply.html#2026-12-16T09:47:16.184-05:00",
+  "feedId": "health-canada",
+  "feedName": "Health Canada",
+  "title": "Small business mitigation for drugs and medical devices: Before you apply for or renew small business status",
+  "link": "https://www.canada.ca/en/health-canada/services/drugs-health-products/funding-fees/small-business-mitigation/before-apply.html",
+  "lastmod": "2026-12-16T09:47:16.184-05:00",
+  "kind": "Updated",
+  "previous": "2026-12-08T14:29:58.133-05:00",
+  "detectedAt": "2026-12-16T16:33:37.351Z"
+ },
+ {
+  "id": "https://www.canada.ca/en/health-canada/services/drugs-health-products/funding-fees/small-business-mitigation/how-apply.html#2026-12-16T09:47:43.541-05:00",
+  "feedId": "health-canada",
+  "feedName": "Health Canada",
+  "title": "Small business mitigation for drugs and medical devices: How to apply for or renew small business status",
+  "link": "https://www.canada.ca/en/health-canada/services/drugs-health-products/funding-fees/small-business-mitigation/how-apply.html",
+  "lastmod": "2026-12-16T09:47:43.541-05:00",
+  "kind": "Updated",
+  "previous": "2025-09-11T16:02:03.414-04:00",
+  "detectedAt": "2026-12-16T16:33:37.351Z"
+ },
+ {
+  "id": "https://www.canada.ca/en/health-canada/services/drugs-health-products/funding-fees/small-business-mitigation/after-apply.html#2026-12-16T09:48:12.776-05:00",
+  "feedId": "health-canada",
+  "feedName": "Health Canada",
+  "title": "Small business mitigation for drugs and medical devices: After you apply for small business status",
+  "link": "https://www.canada.ca/en/health-canada/services/drugs-health-products/funding-fees/small-business-mitigation/after-apply.html",
+  "lastmod": "2026-12-16T09:48:12.776-05:00",
+  "kind": "Updated",
+  "previous": "2025-09-11T13:08:06.672-04:00",
+  "detectedAt": "2026-12-16T16:33:37.351Z"
+ },
+ {
   "id": "https://www.canada.ca/en/health-canada/services/opioids/overdose-crisis-toxic-illegal-drug-supply.html#2026-12-15T14:56:01.995-05:00",
   "feedId": "health-canada",
   "feedName": "Health Canada",
@@ -11802,50 +11846,6 @@
   "lastmod": "2026-11-23T13:34:46.768-05:00",
   "kind": "Updated",
   "previous": "2025-12-01T08:13:37.672-05:00",
-  "detectedAt": "2026-11-24T01:44:54.300Z"
- },
- {
-  "id": "https://www.canada.ca/en/health-canada/services/drugs-health-products/funding-fees/fees-respect-human-drugs-medical-devices/medical-device-establishment-licence-funding-fees-drugs-health-products.html#2026-11-23T13:34:10.623-05:00",
-  "feedId": "health-canada",
-  "feedName": "Health Canada",
-  "title": "Fees for Examination of an Application for an Establishment Licence: Medical Devices",
-  "link": "https://www.canada.ca/en/health-canada/services/drugs-health-products/funding-fees/fees-respect-human-drugs-medical-devices/medical-device-establishment-licence-funding-fees-drugs-health-products.html",
-  "lastmod": "2026-11-23T13:34:10.623-05:00",
-  "kind": "Updated",
-  "previous": "2025-12-01T08:12:38.948-05:00",
-  "detectedAt": "2026-11-24T01:44:54.300Z"
- },
- {
-  "id": "https://www.canada.ca/en/health-canada/services/drugs-health-products/funding-fees/fees-respect-human-drugs-medical-devices/medical-device-licence-application-review-funding-fees-drugs-health-products.html#2026-11-23T13:38:16.990-05:00",
-  "feedId": "health-canada",
-  "feedName": "Health Canada",
-  "title": "Fees for examining a licence application, amendment application for licence or amendment to authorization, for medical devices",
-  "link": "https://www.canada.ca/en/health-canada/services/drugs-health-products/funding-fees/fees-respect-human-drugs-medical-devices/medical-device-licence-application-review-funding-fees-drugs-health-products.html",
-  "lastmod": "2026-11-23T13:38:16.990-05:00",
-  "kind": "Updated",
-  "previous": "2025-12-01T08:12:54.899-05:00",
-  "detectedAt": "2026-11-24T01:44:54.300Z"
- },
- {
-  "id": "https://www.canada.ca/en/health-canada/services/drugs-health-products/funding-fees/fees-respect-human-drugs-medical-devices/pharmaceutical-submission-application-review-funding-fees-drugs-health-products.html#2026-11-23T13:28:21.472-05:00",
-  "feedId": "health-canada",
-  "feedName": "Health Canada",
-  "title": "Fees for Examination of a Submission: Drugs for Human Use",
-  "link": "https://www.canada.ca/en/health-canada/services/drugs-health-products/funding-fees/fees-respect-human-drugs-medical-devices/pharmaceutical-submission-application-review-funding-fees-drugs-health-products.html",
-  "lastmod": "2026-11-23T13:28:21.472-05:00",
-  "kind": "Updated",
-  "previous": "2025-12-01T08:13:08.167-05:00",
-  "detectedAt": "2026-11-24T01:44:54.300Z"
- },
- {
-  "id": "https://www.canada.ca/en/health-canada/services/drugs-health-products/funding-fees/fees-respect-human-drugs-medical-devices/fees-master-files-human-drugs.html#2026-11-23T13:29:11.069-05:00",
-  "feedId": "health-canada",
-  "feedName": "Health Canada",
-  "title": "Fees for Drug Master Files",
-  "link": "https://www.canada.ca/en/health-canada/services/drugs-health-products/funding-fees/fees-respect-human-drugs-medical-devices/fees-master-files-human-drugs.html",
-  "lastmod": "2026-11-23T13:29:11.069-05:00",
-  "kind": "Updated",
-  "previous": "2025-12-01T08:12:23.705-05:00",
   "detectedAt": "2026-11-24T01:44:54.300Z"
  }
 ]
