@@ -3,14 +3,14 @@
     "health-canada": {
       "ok": true,
       "baseline": false,
-      "urlsInSitemap": 14919,
+      "urlsInSitemap": 14909,
       "urlsMatchingFilter": 5833,
-      "newOrUpdated": 11
+      "newOrUpdated": 0
     },
     "cra": {
       "ok": true,
       "baseline": false,
-      "urlsInSitemap": 12277,
+      "urlsInSitemap": 12299,
       "urlsMatchingFilter": 285,
       "newOrUpdated": 0
     },
@@ -45,9 +45,9 @@
     "agco": {
       "ok": true,
       "baseline": false,
-      "urlsInSitemap": 5220,
-      "urlsMatchingFilter": 1468,
-      "newOrUpdated": 0
+      "urlsInSitemap": 5222,
+      "urlsMatchingFilter": 1469,
+      "newOrUpdated": 2
     }
   }
 }
