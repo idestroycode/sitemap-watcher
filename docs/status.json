@@ -10,7 +10,7 @@
     "cra": {
       "ok": true,
       "baseline": false,
-      "urlsInSitemap": 12299,
+      "urlsInSitemap": 12333,
       "urlsMatchingFilter": 285,
       "newOrUpdated": 0
     },
@@ -47,7 +47,7 @@
       "baseline": false,
       "urlsInSitemap": 5222,
       "urlsMatchingFilter": 1469,
-      "newOrUpdated": 2
+      "newOrUpdated": 0
     }
   }
 }
