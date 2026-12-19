@@ -7091,6 +7091,7 @@
     "https://www.agco.ca/en/news/agco-requires-liquor-licensed-establishments-ontario-stop-offering-gotskill-gambling-machines": "2024-06-03T14:08:02-04:00",
     "https://www.agco.ca/en/news/agco-safeguarding-minors-new-measures-prevent-underage-access-alcohol-and-cannabis-products": "2026-01-14T13:56:00-05:00",
     "https://www.agco.ca/en/news/agco-secures-comprehensive-settlement-following-findings-unlawful-sndl-influence-over-43": "2026-12-17T10:33:52-05:00",
+    "https://www.agco.ca/en/news/agco-secures-comprehensive-settlement-following-findings-unlawful-sndl-influence-over-46": "2026-12-18T16:51:17-05:00",
     "https://www.agco.ca/en/news/agco-seeks-industry-feedback-regulatory-standards-sport-and-event-betting": "2025-08-06T13:37:48-04:00",
     "https://www.agco.ca/en/news/agco-selected-one-greater-torontos-top-employers-2024": "2024-06-03T12:06:20-04:00",
     "https://www.agco.ca/en/news/agco-selected-one-greater-torontos-top-employers-2025": "2024-12-03T16:23:29-05:00",
@@ -8553,6 +8554,17 @@
  "agco": "[[\"https://www.agco.ca/sitemap.xml?page=1\",\"https://www.agco.ca/sitemap.xml?page=2\",\"https://www.agco.ca/sitemap.xml?page=3\"],\"exclude\",[\"/fr/\",\"agco\\\\.ca/fr([/?#]|$)\",\"horse\",\"gaming\",\"lottery\"]]"
 },
 "items": [
+ {
+  "id": "https://www.agco.ca/en/news/agco-secures-comprehensive-settlement-following-findings-unlawful-sndl-influence-over-46#2026-12-18T16:51:17-05:00",
+  "feedId": "agco",
+  "feedName": "AGCO",
+  "title": "AGCO secures comprehensive settlement following findings of unlawful SNDL influence over 46 Ontario cannabis stores",
+  "link": "https://www.agco.ca/en/news/agco-secures-comprehensive-settlement-following-findings-unlawful-sndl-influence-over-46",
+  "lastmod": "2026-12-18T16:51:17-05:00",
+  "kind": "New URL",
+  "previous": "",
+  "detectedAt": "2026-12-19T02:02:34.676Z"
+ },
  {
   "id": "https://www.canada.ca/en/health-canada/services/inspecting-monitoring-drug-health-products/drug-health-product-inspections.html#2026-12-18T15:45:45.728-05:00",
   "feedId": "health-canada",
@@ -11840,17 +11852,6 @@
   "lastmod": "2026-11-24T09:58:22.635-05:00",
   "kind": "Updated",
   "previous": "2026-11-05T09:18:45.353-05:00",
-  "detectedAt": "2026-11-24T21:29:09.341Z"
- },
- {
-  "id": "https://www.canada.ca/en/health-canada/services/drugs-health-products/biologics-radio-pharmaceuticals-genetic-therapies/what-new-biologics-radiopharmaceuticals-genetic-therapies-health-canada.html#2026-11-24T09:52:29.415-05:00",
-  "feedId": "health-canada",
-  "feedName": "Health Canada",
-  "title": "What's new: Biologics, radiopharmaceuticals and genetic therapies",
-  "link": "https://www.canada.ca/en/health-canada/services/drugs-health-products/biologics-radio-pharmaceuticals-genetic-therapies/what-new-biologics-radiopharmaceuticals-genetic-therapies-health-canada.html",
-  "lastmod": "2026-11-24T09:52:29.415-05:00",
-  "kind": "Updated",
-  "previous": "2026-11-05T10:45:16.141-05:00",
   "detectedAt": "2026-11-24T21:29:09.341Z"
  }
 ]
