@@ -3,9 +3,9 @@
     "health-canada": {
       "ok": true,
       "baseline": false,
-      "urlsInSitemap": 14892,
+      "urlsInSitemap": 14893,
       "urlsMatchingFilter": 5834,
-      "newOrUpdated": 3
+      "newOrUpdated": 4
     },
     "cra": {
       "ok": true,
@@ -31,7 +31,7 @@
     "public-health": {
       "ok": true,
       "baseline": false,
-      "urlsInSitemap": 8852,
+      "urlsInSitemap": 8851,
       "urlsMatchingFilter": 225,
       "newOrUpdated": 0
     },
@@ -45,9 +45,9 @@
     "agco": {
       "ok": true,
       "baseline": false,
-      "urlsInSitemap": 5225,
-      "urlsMatchingFilter": 1469,
-      "newOrUpdated": 2
+      "urlsInSitemap": 5223,
+      "urlsMatchingFilter": 1468,
+      "newOrUpdated": 0
     }
   }
 }
