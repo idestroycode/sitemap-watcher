@@ -6092,7 +6092,7 @@
     "https://www.canada.ca/en/revenue-agency/services/tax/excise-taxes-duties-levies/fuel-charge/remit.html": "2025-12-11T18:04:34.912-05:00",
     "https://www.canada.ca/en/revenue-agency/services/tax/excise-taxes-duties-levies/fuel-charge/report.html": "2025-12-11T13:53:20.532-05:00",
     "https://www.canada.ca/en/revenue-agency/services/tax/individuals/segments/tax-credits-deductions-persons-disabilities/excise-gasoline-tax-refund.html": "2025-01-21T00:00:01.000-05:00",
-    "https://www.canada.ca/en/revenue-agency/services/tax/making-payments-businesses/make-a-payment-excise-taxes-other-levies.html": "2026-12-22T12:03:17.012-05:00",
+    "https://www.canada.ca/en/revenue-agency/services/tax/making-payments-businesses/make-a-payment-excise-taxes-other-levies.html": "2026-12-22T12:03:17.017-05:00",
     "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-duty.html": "2026-05-27T14:16:08.177-04:00",
     "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-duty/excise-duty-circulars.html": "2026-04-15T07:58:18.317-04:00",
     "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-duty/excise-duty-circulars/ed200-1-licensing-requirements-manufacturers-beer-malt-liquor-wort-yeast-malt-products.html": "2026-11-27T09:04:08.285-05:00",
@@ -7232,6 +7232,7 @@
     "https://www.agco.ca/en/news/approval-2026-race-date-change-woodbine": "2026-07-03T13:53:39-04:00",
     "https://www.agco.ca/en/news/approval-2026-race-date-change-woodbine-0": "2026-07-17T16:16:09-04:00",
     "https://www.agco.ca/en/news/approval-2026-race-dates-january-march-2026": "2026-02-02T11:14:02-05:00",
+    "https://www.agco.ca/en/news/approval-2027-race-dates": "2026-12-22T16:51:57-05:00",
     "https://www.agco.ca/en/news/approval-additional-2026-race-dates": "2026-03-18T14:23:27-04:00",
     "https://www.agco.ca/en/news/approval-additional-2026-race-dates-0": "2026-03-25T14:40:06-04:00",
     "https://www.agco.ca/en/news/attention-thoroughbred-trainers-agco-now-fully-reciprocating-hisas-veterinarians-list": "2026-01-16T14:54:26-05:00",
@@ -8556,6 +8557,17 @@
  "agco": "[[\"https://www.agco.ca/sitemap.xml?page=1\",\"https://www.agco.ca/sitemap.xml?page=2\",\"https://www.agco.ca/sitemap.xml?page=3\"],\"exclude\",[\"/fr/\",\"agco\\\\.ca/fr([/?#]|$)\",\"horse\",\"gaming\",\"lottery\"]]"
 },
 "items": [
+ {
+  "id": "https://www.agco.ca/en/news/approval-2027-race-dates#2026-12-22T16:51:57-05:00",
+  "feedId": "agco",
+  "feedName": "AGCO",
+  "title": "Approval of 2027 Race Dates",
+  "link": "https://www.agco.ca/en/news/approval-2027-race-dates",
+  "lastmod": "2026-12-22T16:51:57-05:00",
+  "kind": "New URL",
+  "previous": "",
+  "detectedAt": "2026-12-23T07:41:22.773Z"
+ },
  {
   "id": "https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review.html#2026-12-22T14:13:45.638-05:00",
   "feedId": "health-canada",
@@ -11843,17 +11855,6 @@
   "lastmod": "2026-11-25T11:34:48.924-05:00",
   "kind": "Updated",
   "previous": "2026-11-24T14:22:52.107-05:00",
-  "detectedAt": "2026-11-25T23:19:37.844Z"
- },
- {
-  "id": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/notices/etsl77-budget-2016-restricting-relief-excise-tax-diesel-fuel-aviation-fuel.html#2026-11-25T11:35:36.817-05:00",
-  "feedId": "cra",
-  "feedName": "CRA",
-  "title": "ETSL77 Budget 2016 – Restricting the relief of excise tax on diesel fuel and aviation fuel",
-  "link": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/notices/etsl77-budget-2016-restricting-relief-excise-tax-diesel-fuel-aviation-fuel.html",
-  "lastmod": "2026-11-25T11:35:36.817-05:00",
-  "kind": "Updated",
-  "previous": "2026-11-24T11:30:22.466-05:00",
   "detectedAt": "2026-11-25T23:19:37.844Z"
  }
 ]
