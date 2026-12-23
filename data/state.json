@@ -3506,7 +3506,7 @@
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/shortages/guide-reporting-shortages-discontinuations/when-how-report.html": "2026-10-07T14:39:59.228-04:00",
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/shortages/guide-reporting-shortages-discontinuations/who-must-report.html": "2026-10-07T14:40:57.256-04:00",
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/shortages/hc-class-face-shield.html": "2022-03-24T17:17:03.598-04:00",
-    "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/shortages/list.html": "2026-12-11T14:59:51.480-05:00",
+    "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/shortages/list.html": "2026-12-23T08:02:25.250-05:00",
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/shortages/list/acpi-11-capsular-tension-ring-2026-01-21.html": "2026-01-22T08:46:42.623-05:00",
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/shortages/list/acpi-11-capsular-tension-ring.html": "2025-11-10T16:16:05.773-05:00",
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/shortages/list/acucare-f1-4-ffm.html": "2024-03-18T15:34:44.038-04:00",
@@ -4136,8 +4136,8 @@
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/shortages/list/thora-seal-1-chest-drainage-unit.html": "2026-04-23T13:53:18.330-04:00",
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/shortages/list/tracheal-tube-polar-clear-north-oral-uncuffed-3-0-mm.html": "2026-12-09T08:59:25.451-05:00",
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/shortages/list/tracheal-tube-polar-clear-north-oral-uncuffed-3-5-mm.html": "2026-12-09T08:59:53.051-05:00",
-    "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/shortages/list/tracheal-tube-polar-clear-south-oral-uncuffed-3-0-mm.html": "2026-12-09T09:00:41.298-05:00",
-    "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/shortages/list/tracheal-tube-polar-clear-south-oral-uncuffed-3-5-mm.html": "2026-12-09T09:00:16.791-05:00",
+    "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/shortages/list/tracheal-tube-polar-clear-south-oral-uncuffed-3-0-mm.html": "2026-12-23T07:35:57.243-05:00",
+    "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/shortages/list/tracheal-tube-polar-clear-south-oral-uncuffed-3-5-mm.html": "2026-12-23T07:36:28.390-05:00",
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/shortages/list/tracoe-aeris-ballon-dilatation-catheter.html": "2026-02-13T12:49:41.694-05:00",
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/shortages/list/transform-compliant-occlusion-balloon-catheter.html": "2024-12-27T11:35:45.236-05:00",
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/shortages/list/trilogy-ev300.html": "2026-02-26T11:14:08.967-05:00",
@@ -8558,6 +8558,39 @@
 },
 "items": [
  {
+  "id": "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/shortages/list.html#2026-12-23T08:02:25.250-05:00",
+  "feedId": "health-canada",
+  "feedName": "Health Canada",
+  "title": "Medical device shortages: List of shortages and discontinuations",
+  "link": "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/shortages/list.html",
+  "lastmod": "2026-12-23T08:02:25.250-05:00",
+  "kind": "Updated",
+  "previous": "2026-12-11T14:59:51.480-05:00",
+  "detectedAt": "2026-12-23T15:10:26.381Z"
+ },
+ {
+  "id": "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/shortages/list/tracheal-tube-polar-clear-south-oral-uncuffed-3-0-mm.html#2026-12-23T07:35:57.243-05:00",
+  "feedId": "health-canada",
+  "feedName": "Health Canada",
+  "title": "Medical device shortage: Tracheal Tube Polar Clear South Oral Uncuffed 3.0mm",
+  "link": "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/shortages/list/tracheal-tube-polar-clear-south-oral-uncuffed-3-0-mm.html",
+  "lastmod": "2026-12-23T07:35:57.243-05:00",
+  "kind": "Updated",
+  "previous": "2026-12-09T09:00:41.298-05:00",
+  "detectedAt": "2026-12-23T15:10:26.381Z"
+ },
+ {
+  "id": "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/shortages/list/tracheal-tube-polar-clear-south-oral-uncuffed-3-5-mm.html#2026-12-23T07:36:28.390-05:00",
+  "feedId": "health-canada",
+  "feedName": "Health Canada",
+  "title": "Medical device shortage: Tracheal Tube Polar Clear South Oral Uncuffed 3.5mm",
+  "link": "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/shortages/list/tracheal-tube-polar-clear-south-oral-uncuffed-3-5-mm.html",
+  "lastmod": "2026-12-23T07:36:28.390-05:00",
+  "kind": "Updated",
+  "previous": "2026-12-09T09:00:16.791-05:00",
+  "detectedAt": "2026-12-23T15:10:26.381Z"
+ },
+ {
   "id": "https://www.agco.ca/en/news/approval-2027-race-dates#2026-12-22T16:51:57-05:00",
   "feedId": "agco",
   "feedName": "AGCO",
@@ -11822,39 +11855,6 @@
   "lastmod": "2026-11-25T11:28:10.033-05:00",
   "kind": "Updated",
   "previous": "2026-11-20T17:07:53.699-05:00",
-  "detectedAt": "2026-11-25T23:19:37.844Z"
- },
- {
-  "id": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/notices/etsl57-application-excise-tax-air-conditioners-unsalvageable-scrap-vehicles.html#2026-11-25T11:28:46.376-05:00",
-  "feedId": "cra",
-  "feedName": "CRA",
-  "title": "ETSL57 Application of the excise tax on air conditioners in unsalvageable or scrap vehicles",
-  "link": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/notices/etsl57-application-excise-tax-air-conditioners-unsalvageable-scrap-vehicles.html",
-  "lastmod": "2026-11-25T11:28:46.376-05:00",
-  "kind": "Updated",
-  "previous": "2026-11-24T09:44:57.503-05:00",
-  "detectedAt": "2026-11-25T23:19:37.844Z"
- },
- {
-  "id": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/notices/etsl69-proposed-amendment-ships-stores-regulations-include-renewable-fuels.html#2026-11-25T11:32:33.013-05:00",
-  "feedId": "cra",
-  "feedName": "CRA",
-  "title": "ETSL69 Proposed amendment to the Ships' Stores Regulations to include renewable fuels",
-  "link": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/notices/etsl69-proposed-amendment-ships-stores-regulations-include-renewable-fuels.html",
-  "lastmod": "2026-11-25T11:32:33.013-05:00",
-  "kind": "Updated",
-  "previous": "2026-11-20T11:10:21.320-05:00",
-  "detectedAt": "2026-11-25T23:19:37.844Z"
- },
- {
-  "id": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/notices/etsl76-notice-excise-tax-licensees-canadian-fuel-industry-sector.html#2026-11-25T11:34:48.924-05:00",
-  "feedId": "cra",
-  "feedName": "CRA",
-  "title": "ETSL76 Notice to excise tax licensees in the Canadian fuel industry sector",
-  "link": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/notices/etsl76-notice-excise-tax-licensees-canadian-fuel-industry-sector.html",
-  "lastmod": "2026-11-25T11:34:48.924-05:00",
-  "kind": "Updated",
-  "previous": "2026-11-24T14:22:52.107-05:00",
   "detectedAt": "2026-11-25T23:19:37.844Z"
  }
 ]
