@@ -3506,7 +3506,7 @@
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/shortages/guide-reporting-shortages-discontinuations/when-how-report.html": "2026-10-07T14:39:59.228-04:00",
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/shortages/guide-reporting-shortages-discontinuations/who-must-report.html": "2026-10-07T14:40:57.256-04:00",
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/shortages/hc-class-face-shield.html": "2022-03-24T17:17:03.598-04:00",
-    "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/shortages/list.html": "2026-12-23T08:02:25.250-05:00",
+    "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/shortages/list.html": "2026-12-23T08:02:25.380-05:00",
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/shortages/list/acpi-11-capsular-tension-ring-2026-01-21.html": "2026-01-22T08:46:42.623-05:00",
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/shortages/list/acpi-11-capsular-tension-ring.html": "2025-11-10T16:16:05.773-05:00",
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/shortages/list/acucare-f1-4-ffm.html": "2024-03-18T15:34:44.038-04:00",
@@ -4136,8 +4136,8 @@
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/shortages/list/thora-seal-1-chest-drainage-unit.html": "2026-04-23T13:53:18.330-04:00",
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/shortages/list/tracheal-tube-polar-clear-north-oral-uncuffed-3-0-mm.html": "2026-12-09T08:59:25.451-05:00",
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/shortages/list/tracheal-tube-polar-clear-north-oral-uncuffed-3-5-mm.html": "2026-12-09T08:59:53.051-05:00",
-    "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/shortages/list/tracheal-tube-polar-clear-south-oral-uncuffed-3-0-mm.html": "2026-12-23T07:35:57.243-05:00",
-    "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/shortages/list/tracheal-tube-polar-clear-south-oral-uncuffed-3-5-mm.html": "2026-12-23T07:36:28.390-05:00",
+    "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/shortages/list/tracheal-tube-polar-clear-south-oral-uncuffed-3-0-mm.html": "2026-12-23T07:35:57.551-05:00",
+    "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/shortages/list/tracheal-tube-polar-clear-south-oral-uncuffed-3-5-mm.html": "2026-12-23T07:36:28.573-05:00",
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/shortages/list/tracoe-aeris-ballon-dilatation-catheter.html": "2026-02-13T12:49:41.694-05:00",
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/shortages/list/transform-compliant-occlusion-balloon-catheter.html": "2024-12-27T11:35:45.236-05:00",
     "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/shortages/list/trilogy-ev300.html": "2026-02-26T11:14:08.967-05:00",
@@ -5925,7 +5925,7 @@
   },
   "cra": {
     "https://www.canada.ca/en/revenue-agency/campaigns/cannabis-taxation.html": "2026-04-24T09:55:48.777-04:00",
-    "https://www.canada.ca/en/revenue-agency/corporate/about-canada-revenue-agency-cra/tax-canada-a-conceptual-study/federal-excise-duty-cigarettes.html": "2025-12-24T10:46:21.319-05:00",
+    "https://www.canada.ca/en/revenue-agency/corporate/about-canada-revenue-agency-cra/tax-canada-a-conceptual-study/federal-excise-duty-cigarettes.html": "2026-12-23T10:34:26.389-05:00",
     "https://www.canada.ca/en/revenue-agency/news/2020/12/tax-gap-for-federal-excise-duty-on-cigarettes-and-payment-tax-gap-reports.html": "2020-12-17T10:15:30.416-05:00",
     "https://www.canada.ca/en/revenue-agency/news/about-canada-revenue-agency-cra/comprehensive-settlement-agreements-tobacco-companies.html": "2017-06-22T16:13:34.781-04:00",
     "https://www.canada.ca/en/revenue-agency/news/about-canada-revenue-agency-cra/comprehensive-settlement-agreements-tobacco-companies/comprehensive-settlement-agreements-tobacco-companies-1.html": "2017-06-22T16:13:34.306-04:00",
@@ -8557,6 +8557,17 @@
  "agco": "[[\"https://www.agco.ca/sitemap.xml?page=1\",\"https://www.agco.ca/sitemap.xml?page=2\",\"https://www.agco.ca/sitemap.xml?page=3\"],\"exclude\",[\"/fr/\",\"agco\\\\.ca/fr([/?#]|$)\",\"horse\",\"gaming\",\"lottery\"]]"
 },
 "items": [
+ {
+  "id": "https://www.canada.ca/en/revenue-agency/corporate/about-canada-revenue-agency-cra/tax-canada-a-conceptual-study/federal-excise-duty-cigarettes.html#2026-12-23T10:34:26.389-05:00",
+  "feedId": "cra",
+  "feedName": "CRA",
+  "title": "Tax gap for federal excise duty on cigarettes",
+  "link": "https://www.canada.ca/en/revenue-agency/corporate/about-canada-revenue-agency-cra/tax-canada-a-conceptual-study/federal-excise-duty-cigarettes.html",
+  "lastmod": "2026-12-23T10:34:26.389-05:00",
+  "kind": "Updated",
+  "previous": "2025-12-24T10:46:21.319-05:00",
+  "detectedAt": "2026-12-23T20:37:41.165Z"
+ },
  {
   "id": "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/shortages/list.html#2026-12-23T08:02:25.250-05:00",
   "feedId": "health-canada",
@@ -11844,17 +11855,6 @@
   "lastmod": "2026-11-25T11:42:11.961-05:00",
   "kind": "Updated",
   "previous": "2026-11-24T11:30:43.420-05:00",
-  "detectedAt": "2026-11-25T23:19:37.844Z"
- },
- {
-  "id": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/notices/etsl30-notice-manufacturers-wholesalers-refined-petroleum-products.html#2026-11-25T11:28:10.033-05:00",
-  "feedId": "cra",
-  "feedName": "CRA",
-  "title": "ETSL30 Notice to manufacturers and wholesalers of refined petroleum products",
-  "link": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/notices/etsl30-notice-manufacturers-wholesalers-refined-petroleum-products.html",
-  "lastmod": "2026-11-25T11:28:10.033-05:00",
-  "kind": "Updated",
-  "previous": "2026-11-20T17:07:53.699-05:00",
   "detectedAt": "2026-11-25T23:19:37.844Z"
  }
 ]

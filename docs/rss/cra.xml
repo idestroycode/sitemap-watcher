@@ -5,7 +5,14 @@
     <link>https://idestroycode.github.io/sitemap-watcher/rss/cra.xml</link>
     <description>Sitemap URLs whose lastmod has changed</description>
     <atom:link href="https://idestroycode.github.io/sitemap-watcher/rss/cra.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 22 Dec 2026 21:25:47 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 20:37:41 GMT</lastBuildDate>
+    <item>
+      <title>[CRA] Tax gap for federal excise duty on cigarettes</title>
+      <link>https://www.canada.ca/en/revenue-agency/corporate/about-canada-revenue-agency-cra/tax-canada-a-conceptual-study/federal-excise-duty-cigarettes.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/revenue-agency/corporate/about-canada-revenue-agency-cra/tax-canada-a-conceptual-study/federal-excise-duty-cigarettes.html#2026-12-23T10:34:26.389-05:00</guid>
+      <pubDate>Wed, 23 Dec 2026 15:34:26 GMT</pubDate>
+      <description>&lt;p&gt;&lt;a href=&quot;https://www.canada.ca/en/revenue-agency/corporate/about-canada-revenue-agency-cra/tax-canada-a-conceptual-study/federal-excise-duty-cigarettes.html&quot;&gt;https://www.canada.ca/en/revenue-agency/corporate/about-canada-revenue-agency-cra/tax-canada-a-conceptual-study/federal-excise-duty-cigarettes.html&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Updated. Last modified: Wednesday, December 23, 2026 at 10:34 AM EST (previously Wednesday, December 24, 2025 at 10:46 AM EST)&lt;/p&gt;</description>
+    </item>
     <item>
       <title>[CRA] How to make a payment for excise taxes and other levies</title>
       <link>https://www.canada.ca/en/revenue-agency/services/tax/making-payments-businesses/make-a-payment-excise-taxes-other-levies.html</link>
@@ -264,13 +271,6 @@
       <guid isPermaLink="false">https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/notices/etsl82-temporary-rate-reductions-excise-tax-certain-types-fuel.html#2026-11-25T11:42:11.961-05:00</guid>
       <pubDate>Wed, 25 Nov 2026 16:42:11 GMT</pubDate>
       <description>&lt;p&gt;&lt;a href=&quot;https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/notices/etsl82-temporary-rate-reductions-excise-tax-certain-types-fuel.html&quot;&gt;https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/notices/etsl82-temporary-rate-reductions-excise-tax-certain-types-fuel.html&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Updated. Last modified: Wednesday, November 25, 2026 at 11:42 AM EST (previously Tuesday, November 24, 2026 at 11:30 AM EST)&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[CRA] ETSL30 Notice to manufacturers and wholesalers of refined petroleum products</title>
-      <link>https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/notices/etsl30-notice-manufacturers-wholesalers-refined-petroleum-products.html</link>
-      <guid isPermaLink="false">https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/notices/etsl30-notice-manufacturers-wholesalers-refined-petroleum-products.html#2026-11-25T11:28:10.033-05:00</guid>
-      <pubDate>Wed, 25 Nov 2026 16:28:10 GMT</pubDate>
-      <description>&lt;p&gt;&lt;a href=&quot;https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/notices/etsl30-notice-manufacturers-wholesalers-refined-petroleum-products.html&quot;&gt;https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/notices/etsl30-notice-manufacturers-wholesalers-refined-petroleum-products.html&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Updated. Last modified: Wednesday, November 25, 2026 at 11:28 AM EST (previously Friday, November 20, 2026 at 5:07 PM EST)&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
