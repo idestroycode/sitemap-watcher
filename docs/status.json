@@ -10,7 +10,7 @@
     "cra": {
       "ok": true,
       "baseline": false,
-      "urlsInSitemap": 12335,
+      "urlsInSitemap": 12336,
       "urlsMatchingFilter": 285,
       "newOrUpdated": 0
     },
@@ -38,7 +38,7 @@
     "department-finance": {
       "ok": true,
       "baseline": false,
-      "urlsInSitemap": 4612,
+      "urlsInSitemap": 4613,
       "urlsMatchingFilter": 27,
       "newOrUpdated": 0
     },
