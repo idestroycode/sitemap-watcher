@@ -3,7 +3,7 @@
     "health-canada": {
       "ok": true,
       "baseline": false,
-      "urlsInSitemap": 14885,
+      "urlsInSitemap": 14886,
       "urlsMatchingFilter": 5834,
       "newOrUpdated": 0
     },
@@ -12,12 +12,12 @@
       "baseline": false,
       "urlsInSitemap": 12335,
       "urlsMatchingFilter": 285,
-      "newOrUpdated": 1
+      "newOrUpdated": 0
     },
     "canada-services": {
       "ok": true,
       "baseline": false,
-      "urlsInSitemap": 2185,
+      "urlsInSitemap": 2186,
       "urlsMatchingFilter": 124,
       "newOrUpdated": 0
     },
@@ -31,7 +31,7 @@
     "public-health": {
       "ok": true,
       "baseline": false,
-      "urlsInSitemap": 8851,
+      "urlsInSitemap": 8852,
       "urlsMatchingFilter": 225,
       "newOrUpdated": 0
     },
