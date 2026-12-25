@@ -1,11 +1,32 @@
 {
   "feeds": {
+    "controlled-substances-policy": {
+      "ok": true,
+      "baseline": true,
+      "urlsInSitemap": 48,
+      "urlsMatchingFilter": 48,
+      "newOrUpdated": 0
+    },
+    "finance-draft-legislation": {
+      "ok": true,
+      "baseline": true,
+      "urlsInSitemap": 18,
+      "urlsMatchingFilter": 18,
+      "newOrUpdated": 0
+    },
+    "cannabis-hemp-updates": {
+      "ok": true,
+      "baseline": true,
+      "urlsInSitemap": 16,
+      "urlsMatchingFilter": 16,
+      "newOrUpdated": 0
+    },
     "health-canada": {
       "ok": true,
       "baseline": false,
       "urlsInSitemap": 14886,
       "urlsMatchingFilter": 5834,
-      "newOrUpdated": 1
+      "newOrUpdated": 0
     },
     "cra": {
       "ok": true,
