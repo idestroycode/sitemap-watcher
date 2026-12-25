@@ -2,21 +2,21 @@
   "feeds": {
     "controlled-substances-policy": {
       "ok": true,
-      "baseline": true,
+      "baseline": false,
       "urlsInSitemap": 48,
       "urlsMatchingFilter": 48,
       "newOrUpdated": 0
     },
     "finance-draft-legislation": {
       "ok": true,
-      "baseline": true,
+      "baseline": false,
       "urlsInSitemap": 18,
       "urlsMatchingFilter": 18,
       "newOrUpdated": 0
     },
     "cannabis-hemp-updates": {
       "ok": true,
-      "baseline": true,
+      "baseline": false,
       "urlsInSitemap": 16,
       "urlsMatchingFilter": 16,
       "newOrUpdated": 0
