@@ -4940,7 +4940,7 @@
     "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/industry-licensees-applicants/key-investors.html": "2025-05-15T14:25:04.750-04:00",
     "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/industry-licensees-applicants/key-investors/record-keeping.html": "2025-05-15T14:26:24.935-04:00",
     "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/industry-licensees-applicants/key-investors/reporting-form.html": "2025-05-15T14:26:45.142-04:00",
-    "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/industry-licensees-applicants/licensed-cultivators-processors-sellers.html": "2026-12-18T17:01:21.533-05:00",
+    "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/industry-licensees-applicants/licensed-cultivators-processors-sellers.html": "2026-12-24T17:01:02.599-05:00",
     "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/industry-licensees-applicants/licensing-summary.html": "2023-10-31T11:24:03.213-04:00",
     "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/industry-licensees-applicants/licensing-summary/after-submitting-application-cultivation-processing-sale-medical.html": "2025-04-17T13:55:59.716-04:00",
     "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/industry-licensees-applicants/licensing-summary/apply-cultivation-processing-sale-medical.html": "2025-04-17T13:54:22.275-04:00",
@@ -8558,6 +8558,17 @@
 },
 "items": [
  {
+  "id": "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/industry-licensees-applicants/licensed-cultivators-processors-sellers.html#2026-12-24T17:01:02.599-05:00",
+  "feedId": "health-canada",
+  "feedName": "Health Canada",
+  "title": "Licensed cultivators, processors and sellers of cannabis under the Cannabis Act",
+  "link": "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/industry-licensees-applicants/licensed-cultivators-processors-sellers.html",
+  "lastmod": "2026-12-24T17:01:02.599-05:00",
+  "kind": "Updated",
+  "previous": "2026-12-18T17:01:21.533-05:00",
+  "detectedAt": "2026-12-25T00:01:44.215Z"
+ },
+ {
   "id": "https://www.canada.ca/en/revenue-agency/corporate/about-canada-revenue-agency-cra/tax-canada-a-conceptual-study/federal-excise-duty-cigarettes.html#2026-12-23T10:34:26.389-05:00",
   "feedId": "cra",
   "feedName": "CRA",
@@ -11844,17 +11855,6 @@
   "lastmod": "2026-11-25T11:25:56.469-05:00",
   "kind": "Updated",
   "previous": "2026-11-25T09:05:23.730-05:00",
-  "detectedAt": "2026-11-25T23:19:37.844Z"
- },
- {
-  "id": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/notices/etsl82-temporary-rate-reductions-excise-tax-certain-types-fuel.html#2026-11-25T11:42:11.961-05:00",
-  "feedId": "cra",
-  "feedName": "CRA",
-  "title": "ETSL82 Temporary rate reductions of excise tax on certain types of fuel",
-  "link": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/notices/etsl82-temporary-rate-reductions-excise-tax-certain-types-fuel.html",
-  "lastmod": "2026-11-25T11:42:11.961-05:00",
-  "kind": "Updated",
-  "previous": "2026-11-24T11:30:43.420-05:00",
   "detectedAt": "2026-11-25T23:19:37.844Z"
  }
 ]
