@@ -29,6 +29,29 @@ const CANADA_KEYWORDS = [
 ];
 
 const FEEDS = [
+  // Watched in full: every new or updated page alerts (no keyword filter).
+  // Keep these first so a page also caught by a keyword feed is listed under these names.
+  {
+    id: "controlled-substances-policy",
+    name: "Controlled substances policy documents",
+    urls: ["https://www.canada.ca/en/health-canada/services/health-concerns/controlled-substances-precursor-chemicals/policy-regulations/policy-documents.sitemap.xml"],
+    mode: "exclude",
+    patterns: [], // nothing excluded
+  },
+  {
+    id: "finance-draft-legislation",
+    name: "Finance Canada draft legislation",
+    urls: ["https://www.canada.ca/en/department-finance/corporate/laws-regulations/draft-legislation.sitemap.xml"],
+    mode: "exclude",
+    patterns: [], // nothing excluded
+  },
+  {
+    id: "cannabis-hemp-updates",
+    name: "Cannabis and industrial hemp updates",
+    urls: ["https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/industry-licensees-applicants/updates-cannabis-industrial-hemp.sitemap.xml"],
+    mode: "exclude",
+    patterns: [], // nothing excluded
+  },
   {
     id: "health-canada",
     name: "Health Canada",
@@ -148,11 +171,12 @@ async function main() {
     }
   }
 
+  // A page can be listed in more than one feed's sitemap; email each change once.
+  const alerts = uniqueChanges(newItems, state.items);
+
   // If the email fails this throws, nothing is saved, and the next run retries.
-  if (newItems.length) {
-    await addFullTitles(newItems); // replaces slug-based titles with the real page titles
-    await sendEmail(newItems);
-  }
+  if (newItems.length) await addFullTitles(newItems); // replaces slug-based titles with the real page titles
+  if (alerts.length) await sendEmail(alerts);
 
   for (const [id, next] of Object.entries(nextFeedState)) state.feeds[id] = next;
   for (const [id, sig] of Object.entries(nextSigs)) state.sigs[id] = sig;
@@ -210,6 +234,22 @@ async function checkFeed(feed, prev, opts = {}) {
   }
 
   return { items, next: sortedObject(merged), baseline: false, ...counts };
+}
+
+// Same page and same edit? Some sitemaps give only a date, so then compare the day.
+function sameChange(a, b) {
+  if (a.link !== b.link) return false;
+  const x = a.lastmod || "";
+  const y = b.lastmod || "";
+  if (x.length === 10 || y.length === 10) return x.slice(0, 10) === y.slice(0, 10);
+  return Math.abs(Date.parse(x) - Date.parse(y)) <= MIN_CHANGE_SECONDS * 1000;
+}
+
+// Drops repeats within `items`, and anything already recorded in `seen`
+function uniqueChanges(items, seen = []) {
+  return items.filter(
+    (item, n) => !seen.some((s) => sameChange(s, item)) && !items.slice(0, n).some((s) => sameChange(s, item))
+  );
 }
 
 // true only if `a` is a valid date later than `b` by more than `minSeconds`
@@ -468,7 +508,7 @@ async function writeOutputs(state, status) {
   await mkdir("docs/rss", { recursive: true });
 
   await writeFile(STATE_FILE, serializeState(state));
-  await writeFile("docs/rss.xml", buildRss("Sitemap changes", `${SITE_URL}/rss.xml`, state.items));
+  await writeFile("docs/rss.xml", buildRss("Sitemap changes", `${SITE_URL}/rss.xml`, uniqueChanges(state.items)));
   for (const f of FEEDS) {
     await writeFile(
       `docs/rss/${f.id}.xml`,
