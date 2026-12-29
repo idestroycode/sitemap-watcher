@@ -5,7 +5,84 @@
     <link>https://idestroycode.github.io/sitemap-watcher/rss.xml</link>
     <description>Sitemap URLs whose lastmod has changed</description>
     <atom:link href="https://idestroycode.github.io/sitemap-watcher/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 25 Dec 2026 00:01:44 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 19:11:08 GMT</lastBuildDate>
+    <item>
+      <title>[Health Canada] COVID-19 Vaccines: Authorized vaccines</title>
+      <link>https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines.html#2026-12-29T09:01:59.250-05:00</guid>
+      <pubDate>Tue, 29 Dec 2026 14:01:59 GMT</pubDate>
+      <description>&lt;p&gt;&lt;a href=&quot;https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines.html&quot;&gt;https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines.html&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Updated. Last modified: Tuesday, December 29, 2026 at 9:01 AM EST (previously Tuesday, December 8, 2026 at 7:42 AM EST)&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[Health Canada] COVID-19 protein subunit vaccines</title>
+      <link>https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines/protein-subunit.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines/protein-subunit.html#2026-12-29T09:23:35.152-05:00</guid>
+      <pubDate>Tue, 29 Dec 2026 14:23:35 GMT</pubDate>
+      <description>&lt;p&gt;&lt;a href=&quot;https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines/protein-subunit.html&quot;&gt;https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines/protein-subunit.html&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Updated. Last modified: Tuesday, December 29, 2026 at 9:23 AM EST (previously Thursday, February 17, 2022 at 10:11 AM EST)&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[Health Canada] COVID-19 mRNA vaccines</title>
+      <link>https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines/type-mrna.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines/type-mrna.html#2026-12-29T09:20:17.509-05:00</guid>
+      <pubDate>Tue, 29 Dec 2026 14:20:17 GMT</pubDate>
+      <description>&lt;p&gt;&lt;a href=&quot;https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines/type-mrna.html&quot;&gt;https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines/type-mrna.html&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Updated. Last modified: Tuesday, December 29, 2026 at 9:20 AM EST (previously Thursday, September 1, 2022 at 9:27 AM EDT)&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[Health Canada] COVID-19 viral vector-based vaccines</title>
+      <link>https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines/type-viral-vector.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines/type-viral-vector.html#2026-12-29T09:21:18.682-05:00</guid>
+      <pubDate>Tue, 29 Dec 2026 14:21:18 GMT</pubDate>
+      <description>&lt;p&gt;&lt;a href=&quot;https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines/type-viral-vector.html&quot;&gt;https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines/type-viral-vector.html&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Updated. Last modified: Tuesday, December 29, 2026 at 9:21 AM EST (previously Wednesday, January 10, 2024 at 4:08 PM EST)&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[Health Canada] Pfizer-BioNTech Comirnaty COVID-19 vaccine</title>
+      <link>https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines/pfizer-biontech.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines/pfizer-biontech.html#2026-12-29T09:19:07.742-05:00</guid>
+      <pubDate>Tue, 29 Dec 2026 14:19:07 GMT</pubDate>
+      <description>&lt;p&gt;&lt;a href=&quot;https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines/pfizer-biontech.html&quot;&gt;https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines/pfizer-biontech.html&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Updated. Last modified: Tuesday, December 29, 2026 at 9:19 AM EST (previously Monday, February 16, 2026 at 11:38 AM EST)&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[Health Canada] Moderna Spikevax COVID-19 vaccine</title>
+      <link>https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines/moderna.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines/moderna.html#2026-12-29T09:13:32.691-05:00</guid>
+      <pubDate>Tue, 29 Dec 2026 14:13:32 GMT</pubDate>
+      <description>&lt;p&gt;&lt;a href=&quot;https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines/moderna.html&quot;&gt;https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines/moderna.html&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Updated. Last modified: Tuesday, December 29, 2026 at 9:13 AM EST (previously Monday, February 16, 2026 at 11:31 AM EST)&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[Health Canada] AstraZeneca Vaxzevria COVID-19 vaccine</title>
+      <link>https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines/astrazeneca.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines/astrazeneca.html#2026-12-29T09:05:38.728-05:00</guid>
+      <pubDate>Tue, 29 Dec 2026 14:05:38 GMT</pubDate>
+      <description>&lt;p&gt;&lt;a href=&quot;https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines/astrazeneca.html&quot;&gt;https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines/astrazeneca.html&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Updated. Last modified: Tuesday, December 29, 2026 at 9:05 AM EST (previously Monday, February 16, 2026 at 11:18 AM EST)&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[Health Canada] Janssen Jcovden (Johnson &amp; Johnson) COVID-19 vaccine</title>
+      <link>https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines/janssen.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines/janssen.html#2026-12-29T09:09:58.669-05:00</guid>
+      <pubDate>Tue, 29 Dec 2026 14:09:58 GMT</pubDate>
+      <description>&lt;p&gt;&lt;a href=&quot;https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines/janssen.html&quot;&gt;https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines/janssen.html&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Updated. Last modified: Tuesday, December 29, 2026 at 9:09 AM EST (previously Monday, February 16, 2026 at 11:20 AM EST)&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[Health Canada] Sanofi Nuvaxovid COVID-19 vaccine</title>
+      <link>https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines/sanofi.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines/sanofi.html#2026-12-29T09:18:08.820-05:00</guid>
+      <pubDate>Tue, 29 Dec 2026 14:18:08 GMT</pubDate>
+      <description>&lt;p&gt;&lt;a href=&quot;https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines/sanofi.html&quot;&gt;https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines/sanofi.html&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Updated. Last modified: Tuesday, December 29, 2026 at 9:18 AM EST (previously Tuesday, December 8, 2026 at 7:30 AM EST)&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[Health Canada] COVID-19 plant-based vaccines : About, how they work, safety</title>
+      <link>https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines/plant-based.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines/plant-based.html#2026-12-29T09:24:36.646-05:00</guid>
+      <pubDate>Tue, 29 Dec 2026 14:24:36 GMT</pubDate>
+      <description>&lt;p&gt;&lt;a href=&quot;https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines/plant-based.html&quot;&gt;https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines/plant-based.html&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Updated. Last modified: Tuesday, December 29, 2026 at 9:24 AM EST (previously Monday, April 17, 2023 at 12:51 PM EDT)&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[Health Canada] Medicago Covifenz COVID-19 vaccine</title>
+      <link>https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines/medicago.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines/medicago.html#2026-12-29T09:12:37.011-05:00</guid>
+      <pubDate>Tue, 29 Dec 2026 14:12:37 GMT</pubDate>
+      <description>&lt;p&gt;&lt;a href=&quot;https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines/medicago.html&quot;&gt;https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines/medicago.html&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Updated. Last modified: Tuesday, December 29, 2026 at 9:12 AM EST (previously Monday, February 16, 2026 at 11:22 AM EST)&lt;/p&gt;</description>
+    </item>
     <item>
       <title>[Health Canada] Licensed cultivators, processors and sellers of cannabis under the Cannabis Act</title>
       <link>https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/industry-licensees-applicants/licensed-cultivators-processors-sellers.html</link>
@@ -2028,83 +2105,6 @@
       <guid isPermaLink="false">https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drug-medical-device-food-shortages/interim-order-2021/explanatory-note.html#2026-11-25T15:58:18.555-05:00</guid>
       <pubDate>Wed, 25 Nov 2026 20:58:18 GMT</pubDate>
       <description>&lt;p&gt;&lt;a href=&quot;https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drug-medical-device-food-shortages/interim-order-2021/explanatory-note.html&quot;&gt;https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drug-medical-device-food-shortages/interim-order-2021/explanatory-note.html&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Updated. Last modified: Wednesday, November 25, 2026 at 3:58 PM EST (previously Monday, January 23, 2023 at 3:52 PM EST)&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[Health Canada] Updates for cannabis and industrial hemp</title>
-      <link>https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/industry-licensees-applicants/updates-cannabis-industrial-hemp.html</link>
-      <guid isPermaLink="false">https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/industry-licensees-applicants/updates-cannabis-industrial-hemp.html#2026-11-25T14:09:33.306-05:00</guid>
-      <pubDate>Wed, 25 Nov 2026 19:09:33 GMT</pubDate>
-      <description>&lt;p&gt;&lt;a href=&quot;https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/industry-licensees-applicants/updates-cannabis-industrial-hemp.html&quot;&gt;https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/industry-licensees-applicants/updates-cannabis-industrial-hemp.html&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Updated. Last modified: Wednesday, November 25, 2026 at 2:09 PM EST (previously Tuesday, November 24, 2026 at 4:04 PM EST)&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[Health Canada] Red Tape Reduction Initiative: Summary of changes to cannabis publications</title>
-      <link>https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/industry-licensees-applicants/updates-cannabis-industrial-hemp/red-tape-reduction-initiative-summary-changes-cannabis-publications.html</link>
-      <guid isPermaLink="false">https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/industry-licensees-applicants/updates-cannabis-industrial-hemp/red-tape-reduction-initiative-summary-changes-cannabis-publications.html#2026-11-25T15:24:13.008-05:00</guid>
-      <pubDate>Wed, 25 Nov 2026 20:24:13 GMT</pubDate>
-      <description>&lt;p&gt;&lt;a href=&quot;https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/industry-licensees-applicants/updates-cannabis-industrial-hemp/red-tape-reduction-initiative-summary-changes-cannabis-publications.html&quot;&gt;https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/industry-licensees-applicants/updates-cannabis-industrial-hemp/red-tape-reduction-initiative-summary-changes-cannabis-publications.html&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Updated. Last modified: Wednesday, November 25, 2026 at 3:24 PM EST (previously Wednesday, July 22, 2026 at 12:17 PM EDT)&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[CRA] Excise taxes and other levies memoranda</title>
-      <link>https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/memoranda.html</link>
-      <guid isPermaLink="false">https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/memoranda.html#2026-11-25T11:02:29.496-05:00</guid>
-      <pubDate>Wed, 25 Nov 2026 16:02:29 GMT</pubDate>
-      <description>&lt;p&gt;&lt;a href=&quot;https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/memoranda.html&quot;&gt;https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/memoranda.html&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Updated. Last modified: Wednesday, November 25, 2026 at 11:02 AM EST (previously Tuesday, November 24, 2026 at 4:23 PM EST)&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[CRA] X2-1 Licences</title>
-      <link>https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/memoranda/x2-1-licences.html</link>
-      <guid isPermaLink="false">https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/memoranda/x2-1-licences.html#2026-11-25T10:41:15.830-05:00</guid>
-      <pubDate>Wed, 25 Nov 2026 15:41:15 GMT</pubDate>
-      <description>&lt;p&gt;&lt;a href=&quot;https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/memoranda/x2-1-licences.html&quot;&gt;https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/memoranda/x2-1-licences.html&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Updated. Last modified: Wednesday, November 25, 2026 at 10:41 AM EST (previously Friday, November 20, 2026 at 1:45 PM EST)&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[CRA] X2-2 Small manufacturers</title>
-      <link>https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/memoranda/x2-2-small-manufacturers.html</link>
-      <guid isPermaLink="false">https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/memoranda/x2-2-small-manufacturers.html#2026-11-25T10:43:54.223-05:00</guid>
-      <pubDate>Wed, 25 Nov 2026 15:43:54 GMT</pubDate>
-      <description>&lt;p&gt;&lt;a href=&quot;https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/memoranda/x2-2-small-manufacturers.html&quot;&gt;https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/memoranda/x2-2-small-manufacturers.html&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Updated. Last modified: Wednesday, November 25, 2026 at 10:43 AM EST (previously Friday, November 20, 2026 at 1:59 PM EST)&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[CRA] X2-3 Bonds given as security by licensed wholesalers</title>
-      <link>https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/memoranda/x2-3-bonds-given-security-licensed-wholesalers.html</link>
-      <guid isPermaLink="false">https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/memoranda/x2-3-bonds-given-security-licensed-wholesalers.html#2026-11-25T10:44:49.054-05:00</guid>
-      <pubDate>Wed, 25 Nov 2026 15:44:49 GMT</pubDate>
-      <description>&lt;p&gt;&lt;a href=&quot;https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/memoranda/x2-3-bonds-given-security-licensed-wholesalers.html&quot;&gt;https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/memoranda/x2-3-bonds-given-security-licensed-wholesalers.html&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Updated. Last modified: Wednesday, November 25, 2026 at 10:44 AM EST (previously Friday, November 20, 2026 at 2:13 PM EST)&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[CRA] X3-2 Liability for tax</title>
-      <link>https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/memoranda/x3-2-liability-tax.html</link>
-      <guid isPermaLink="false">https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/memoranda/x3-2-liability-tax.html#2026-11-25T10:50:29.372-05:00</guid>
-      <pubDate>Wed, 25 Nov 2026 15:50:29 GMT</pubDate>
-      <description>&lt;p&gt;&lt;a href=&quot;https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/memoranda/x3-2-liability-tax.html&quot;&gt;https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/memoranda/x3-2-liability-tax.html&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Updated. Last modified: Wednesday, November 25, 2026 at 10:50 AM EST (previously Friday, November 20, 2026 at 2:45 PM EST)&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[CRA] X6-1 Books and records</title>
-      <link>https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/memoranda/x6-1-books-records.html</link>
-      <guid isPermaLink="false">https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/memoranda/x6-1-books-records.html#2026-11-25T10:39:51.309-05:00</guid>
-      <pubDate>Wed, 25 Nov 2026 15:39:51 GMT</pubDate>
-      <description>&lt;p&gt;&lt;a href=&quot;https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/memoranda/x6-1-books-records.html&quot;&gt;https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/memoranda/x6-1-books-records.html&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Updated. Last modified: Wednesday, November 25, 2026 at 10:39 AM EST (previously Friday, November 20, 2026 at 2:52 PM EST)&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[CRA] X6-2 Returns and payments</title>
-      <link>https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/memoranda/x6-2-returns-payments.html</link>
-      <guid isPermaLink="false">https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/memoranda/x6-2-returns-payments.html#2026-11-25T10:53:37.068-05:00</guid>
-      <pubDate>Wed, 25 Nov 2026 15:53:37 GMT</pubDate>
-      <description>&lt;p&gt;&lt;a href=&quot;https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/memoranda/x6-2-returns-payments.html&quot;&gt;https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/memoranda/x6-2-returns-payments.html&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Updated. Last modified: Wednesday, November 25, 2026 at 10:53 AM EST (previously Friday, November 20, 2026 at 3:14 PM EST)&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[CRA] X6-3 Objections and appeals</title>
-      <link>https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/memoranda/x6-3-objections-appeals.html</link>
-      <guid isPermaLink="false">https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/memoranda/x6-3-objections-appeals.html#2026-11-25T10:57:10.727-05:00</guid>
-      <pubDate>Wed, 25 Nov 2026 15:57:10 GMT</pubDate>
-      <description>&lt;p&gt;&lt;a href=&quot;https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/memoranda/x6-3-objections-appeals.html&quot;&gt;https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/memoranda/x6-3-objections-appeals.html&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Updated. Last modified: Wednesday, November 25, 2026 at 10:57 AM EST (previously Friday, November 20, 2026 at 3:21 PM EST)&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[CRA] Excise taxes and other levies notices</title>
-      <link>https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/notices.html</link>
-      <guid isPermaLink="false">https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/notices.html#2026-11-25T11:25:56.469-05:00</guid>
-      <pubDate>Wed, 25 Nov 2026 16:25:56 GMT</pubDate>
-      <description>&lt;p&gt;&lt;a href=&quot;https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/notices.html&quot;&gt;https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-taxes-other-levies/notices.html&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Updated. Last modified: Wednesday, November 25, 2026 at 11:25 AM EST (previously Wednesday, November 25, 2026 at 9:05 AM EST)&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

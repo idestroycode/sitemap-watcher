@@ -24,14 +24,14 @@
     "health-canada": {
       "ok": true,
       "baseline": false,
-      "urlsInSitemap": 14886,
+      "urlsInSitemap": 14876,
       "urlsMatchingFilter": 5834,
-      "newOrUpdated": 0
+      "newOrUpdated": 11
     },
     "cra": {
       "ok": true,
       "baseline": false,
-      "urlsInSitemap": 12336,
+      "urlsInSitemap": 12263,
       "urlsMatchingFilter": 285,
       "newOrUpdated": 0
     },
@@ -59,7 +59,7 @@
     "department-finance": {
       "ok": true,
       "baseline": false,
-      "urlsInSitemap": 4613,
+      "urlsInSitemap": 4614,
       "urlsMatchingFilter": 27,
       "newOrUpdated": 0
     },
