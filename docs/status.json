@@ -24,9 +24,9 @@
     "health-canada": {
       "ok": true,
       "baseline": false,
-      "urlsInSitemap": 14876,
+      "urlsInSitemap": 14878,
       "urlsMatchingFilter": 5834,
-      "newOrUpdated": 0
+      "newOrUpdated": 7
     },
     "cra": {
       "ok": true,
