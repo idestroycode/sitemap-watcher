@@ -26,7 +26,7 @@
       "baseline": false,
       "urlsInSitemap": 14886,
       "urlsMatchingFilter": 5842,
-      "newOrUpdated": 9
+      "newOrUpdated": 0
     },
     "cra": {
       "ok": true,
@@ -68,7 +68,7 @@
       "baseline": false,
       "urlsInSitemap": 5227,
       "urlsMatchingFilter": 1470,
-      "newOrUpdated": 1
+      "newOrUpdated": 0
     }
   }
 }
